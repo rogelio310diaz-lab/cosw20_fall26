@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Ultimate Food Showdown: Green Tamles vs Red Tamales</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="title">Ultimate Food Showdown: Green Tamles vs Red Tamales</h1>
+    </header>
+    <main>
+      <img
+        src="Tamles green and red.avif"
+        alt="Tamles place on the table showing variety types of tamles incuding red and green tamales"
+        .
+      />
+      <p id="description">
+        This Survey is about which tamles people prefer: green or red. The goal
+        is to find out which types of tamles is the most favorte and what people
+        like about each one.
+      </p>
+      <form method="post" action="" id="survey-form">
+        <p>
+          <label for="name" id="name-label">First and Last Name</label>
+          <input
+            placeholder="Enter your first and last name "
+            type="text"
+            name="name"
+            id="name"
+            required
+          />
+        </p>
+        <p>
+          <label for="email" id="email-label">Email Address</label>
+          <input
+            placeholder="Enter a valid email address"
+            type="email"
+            name="email"
+            id="email"
+            required
+          />
+        </p>
+        <p>
+          <label for="number" id="number-label">Age</label>
+          <input
+            placeholder="Enter your age 13-105"
+            type="number"
+            min="13"
+            max="105"
+            id="number"
+          />
+        </p>
+        <p>
+          <label for="dropdown">what is your final decsion</label>
+          <select id="dropdown" name="tamale-preference">
+            <option value="green">Green Tamles</option>
+            <option value="red">Red Tamles</option>
+            <option value="still deciding">Still Deciding</option>
+            <option value="never-tried">Never Tried Tamales</option>
+          </select>
+        </p>
+        <p>
+          How spicy do you like your tamales <br />
+          <input type="radio" id="mild" name="spice" value="mild" />
+          <label for="mild">Mild</label><br />
+          <input type="radio" id="medium" name="spice" value="medium" />
+          <label for="medium">Medium</label><br />
+          <input type="radio" id="spicy" name="spice" value="very-spicy" />
+          <label for="very-spicy">very Spicy</label>
+        </p>
+        <p>
+          "What do you like to add to your tamales?<br />
+          <input type="checkbox" id="salsa" name="toppings" value="salsa" />
+          <label for="salsa">Salsa</label><br />
+          <input type="checkbox" id="cheese" name="toppings" value="cheese" />
+          <label for="cheese">Cheese</label><br />
+          <input
+            type="checkbox"
+            id="hot-sauce"
+            name="topppings"
+            value="hot-sauce"
+          />
+          <label for="hot-sauce"> Hot Sauce</label><br />
+          <input type="checkbox" id="none" name="toppings" value="none" />
+          <label for="none">Nothing Extra</label><br />
+        </p>
+        <p>Any other comments?<br /><textarea></textarea></p>
+        <p><input id="submit" type="submit" /></p>
+      </form>
+    </main>
+    <footer>
+      <p>Rogelio D. Sept 2026 COSW 20 Web Project 1</p>
+    </footer>
+  </body>
+</html>
