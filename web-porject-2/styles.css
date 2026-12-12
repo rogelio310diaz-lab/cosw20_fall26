@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Cinzel+Decorative:wght@400;700;900&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Cinzel Decorative", serif;
+  background-color: #faf9f9;
+  color: #011936;
+  line-height: 1.6;
+}
+.site-header {
+  background-color: #09271e;
+  color: #f5f0e5;
+  padding: 20px 30px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 4px solid #c5a45d;
+}
+.logo-text {
+  font-family: "Black Ops One", serif;
+  font-size: 32px;
+  color: #c5a45d;
+  letter-spacing: 2px;
+}
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.main-nav a {
+  color: #f5f0e5;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+.main-nav a:hover {
+  background-color: #c5a45d;
+  color: #09271e;
+}
+#playing-cards {
+  width: 90%;
+  max-width: 1000px;
+  margin: 25px auto;
+}
+.hero-section,
+.content-section {
+  background-color: transparent;
+  padding: 0px;
+  margin-bottom: 20px;
+}
+h2,
+h3 {
+  font-family: "Cinzel Decorative", serif;
+}
+h2 {
+  color: #123b2d;
+  margin-top: 0;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #c5a45d;
+}
+h3 {
+  color: #18734b;
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+p {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+ul,
+ol {
+  margin-top: 5px;
+  margin-bottom: 12px;
+  padding-left: 25px;
+}
+li {
+  margin-bottom: 5px;
+}
+.education-block {
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #d8cba9;
+}
+.game-image {
+  width: fit-content;
+  margin: 15px auto;
+  background-color: #fffdf7;
+}
+.game-image img {
+  display: block;
+  max-width: 40%;
+  height: auto;
+  margin: 0;
+  border-radius: 5px;
+}
+.cards-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.cards-section h2,
+.cards-section p {
+  width: 100%;
+}
+.card {
+  display: flex;
+  justify-content: space-between;
+  width: 150px;
+  height: 200px;
+  padding: 10px;
+  border: 3px solid #c5a45d;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-size: 24px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  align-self: flex-start;
+}
+.middle {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  gap: 20px;
+}
+.right {
+  display: flex;
+  flex-direction: column;
+  align-self: flex-end;
+}
+.green-card {
+  background-color: #09271e;
+  color: #f5f0e5;
+}
+.red-card {
+  background-color: #7f2525;
+  color: white;
+}
+.black-card {
+  background-color: #263238;
+  color: white;
+}
+.card {
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translatey(-10px);
+}
+.site-footer {
+  text-align: center;
+  margin: 25px auto;
+  padding: 15px;
+}
