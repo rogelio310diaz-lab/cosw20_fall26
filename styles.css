@@ -1,6 +1,187 @@
-h1 {
-  font-family: Arial;
+@import url('https://fonts.googleapis.com/css2?family=Bilbo&family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+:root {
+  --Persian-Blue: #2541B2;
+  --Cool-Sky: #65AFFF;
+  --Blue-Spruce: #136F63;
+  --Turquoise: #4CE0D2;
+  --White: #FFFFFF;
+  --Ice-Blue: #F4F8FF;
+  --Charcoal-Blue: #263238;
 }
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
-  text-align: center;
+  background-color: var(--Ice-Blue);
+  color: var(--Charcoal-Blue);
+  font-family: "Comic Neue", cursive;
+  line-height: 1.6;
 }
+
+header {
+  background-color: var(--Persian-Blue);
+  color: var(--White);
+  text-align: center;
+  padding: 45px 20px;
+}
+
+header h1 {
+  font-family: "Bilbo", cursive;
+  font-size: 4rem;
+  margin-bottom: 15px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+nav a {
+  color: var(--White);
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--Turquoise);
+}
+
+nav a:focus-visible {
+  outline: 2px solid var(--Turquoise);
+  outline-offset: 4px;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 25px;
+}
+
+section {
+  margin-bottom: 50px;
+  scroll-margin-top: 20px;
+}
+
+section h2 {
+  font-family: "Bilbo", cursive;
+  color: var(--Persian-Blue);
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  border-bottom: 3px solid var(--Cool-Sky);
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+#about p {
+  max-width: 850px;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.project-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.project-card {
+  background-color: var(--White);
+  padding: 25px;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  flex: 1 1 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--Turquoise);
+  box-shadow: 0 8px 18px rgba(37, 65, 178, 0.15);
+}
+
+.project-card h3 {
+  font-family: "Comic Neue", cursive;
+  color: var(--Blue-Spruce);
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.project-card a {
+  color: var(--Blue-Spruce);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.project-card a:hover {
+  color: var(--Persian-Blue);
+  text-decoration: underline;
+}
+
+.project-card a:focus-visible {
+  outline: 2px solid var(--Cool-Sky);
+  outline-offset: 4px;
+}
+
+.project-card p {
+  font-family: "Comic Neue", cursive;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-top: 12px;
+  color: var(--Charcoal-Blue);
+}
+
+footer {
+  background-color: var(--Persian-Blue);
+  color: var(--White);
+  text-align: center;
+  padding: 25px;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 30px 15px;
+  }
+
+ .project-container {
+   flex-direction: column;
+ }
+  
+   header h1{
+    font-size: 3rem;
+  }
+
+  nav {
+    gap: 15px;
+  }
+
+  main {
+    padding: 30px 18px;
+  }
+
+  section h2 {
+    font-size: 2.3rem;
+  }
+
+  .project-card {
+    width: 100%;
+  }
+
+  footer {
+    padding: 20px 15px;
+  }
+}
+
+
+  
+  
+  
+
